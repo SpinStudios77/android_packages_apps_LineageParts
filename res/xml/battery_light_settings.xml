@@ -27,7 +27,7 @@
         <lineageos.preference.LineageSystemSettingSwitchPreference
             android:key="battery_light_full_charge_disabled"
             android:title="@string/battery_light_full_charge_disabled_title"
-            android:defaultValue="true"
+            android:defaultValue="false"
             android:dependency="battery_light_enabled" />
 
     </PreferenceCategory>

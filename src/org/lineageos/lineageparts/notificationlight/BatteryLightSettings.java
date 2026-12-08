@@ -52,7 +52,8 @@ public class BatteryLightSettings extends SettingsPreferenceFragment implements
     private static final String BRIGHTNESS_ZEN_PREFERENCE = "battery_light_brightness_level_zen";
 
     private static final boolean DEFAULT_LIGHT_ENABLED_PREF = true;
-    private static final boolean DEFAULT_LIGHT_FULL_CHARGE_DISABLED_PREF = true;
+    // Keep in sync with lineage-sdk's LineageBatteryLights and battery_light_settings.xml.
+    private static final boolean DEFAULT_LIGHT_FULL_CHARGE_DISABLED_PREF = false;
     private static final boolean DEFAULT_PULSE_ENABLED_PREF = true;
 
     private ApplicationLightPreference mLowColorPref;

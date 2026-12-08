@@ -314,9 +314,15 @@ public class ButtonSettings extends SettingsPreferenceFragment
                     LineageSettings.System.KEY_MENU_ACTION, Action.MENU);
             mMenuPressAction = initList(KEY_MENU_PRESS, pressAction);
 
+            // Show the same default PhoneWindowManager uses (config_longPressOnMenuBehavior).
+            Action defaultMenuLongPressAction = Action.fromIntSafe(res.getInteger(
+                    org.lineageos.platform.internal.R.integer.config_longPressOnMenuBehavior));
+            if (defaultMenuLongPressAction == Action.NOTHING && !hasAssistKey) {
+                defaultMenuLongPressAction = Action.SEARCH;
+            }
             Action longPressAction = Action.fromSettings(resolver,
                         LineageSettings.System.KEY_MENU_LONG_PRESS_ACTION,
-                        hasAssistKey ? Action.NOTHING : Action.APP_SWITCH);
+                        defaultMenuLongPressAction);
             mMenuLongPressAction = initList(KEY_MENU_LONG_PRESS, longPressAction);
 
         }

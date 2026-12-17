@@ -378,12 +378,20 @@ public class KeyHandler implements DeviceKeyHandler {
         }
     }
 
+    /**
+     * Vibrates briefly to confirm a gesture, unless gesture haptic feedback is turned off or the
+     * ringer is silent.
+     *
+     * Uses the internal ringer mode, the one the vibrator service itself goes by: with Do Not
+     * Disturb on, the external mode reads silent although the ringer was not silenced, and
+     * gestures then gave no feedback at all.
+     */
     private void doHapticFeedback() {
         if (mVibrator == null || !mVibrator.hasVibrator()) {
             return;
         }
 
-        if (mAudioManager.getRingerMode() != AudioManager.RINGER_MODE_SILENT) {
+        if (mAudioManager.getRingerModeInternal() != AudioManager.RINGER_MODE_SILENT) {
             final boolean enabled = LineageSettings.System.getInt(mContext.getContentResolver(),
                     LineageSettings.System.TOUCHSCREEN_GESTURE_HAPTIC_FEEDBACK, 1) != 0;
             if (enabled) {

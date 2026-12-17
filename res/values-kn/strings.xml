@@ -173,6 +173,8 @@
     <string name="backlight_summary_enabled">ಸಶಕ್ತ</string>
     <string name="disable_navkeys_title">ಪರದೆ ಸಂಚರಣೆಪಟ್ಟಿ ಸಶಕ್ತಿಸು</string>
     <string name="disable_navkeys_summary">ಪರದೆ ಸಂಚರಣೆಪಟ್ಟಿ ಸಶಕ್ತಿಸಿ, ಯಂತ್ರಾಂಶ ಗುಂಡಿಗಳನ್ನು ಅಶಕ್ತಿಸು</string>
+    <string name="navbar_keep_home_key_title">ತವರು ಗುಂಡಿಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ</string>
+    <string name="navbar_keep_home_key_summary">ಪರದೆ ಸಂಚರಣೆಪಟ್ಟಿಯ ಜೊತೆಗೆ ಯಂತ್ರಾಂಶ ತವರು ಗುಂಡಿಯೂ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ</string>
     <string name="navigation_bar_category">ಸಂಚರಣಾ ಪಟ್ಟಿ</string>
     <string name="navigation_bar_left_summary">ನೆಲಗಾಣ್ಕೆ ರೀತಿಯಲ್ಲಿ, ಸಂಚರಣಾ ಪಟ್ಟಿಯನ್ನು ಪರದೆಯ ಎಡಬದಿಯಲ್ಲಿಡು</string>
     <string name="navigation_bar_home_long_press_title">ತವರು ದೀರ್ಘವತ್ತು ಕ್ರಿಯೆ</string>

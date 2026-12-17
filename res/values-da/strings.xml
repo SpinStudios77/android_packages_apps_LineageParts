@@ -195,6 +195,8 @@
     <string name="backlight_summary_enabled">Aktiveret</string>
     <string name="disable_navkeys_title">Aktivér navigationsbjælke på skærm</string>
     <string name="disable_navkeys_summary">Aktivér navigationsbjælke på skærm og deaktivér fysiske knapper</string>
+    <string name="navbar_keep_home_key_title">Behold Hjem-knappen</string>
+    <string name="navbar_keep_home_key_summary">Den fysiske Hjem-knap virker stadig sammen med navigationsbjælken på skærmen</string>
     <string name="swap_capacitive_keys_title">Ombyt kapacitive knapper</string>
     <string name="swap_capacitive_keys_summary">Byt om på rækkefølgen af seneste- og tilbage-knapper</string>
     <string name="navigation_bar_category">Navigationsbjælke</string>

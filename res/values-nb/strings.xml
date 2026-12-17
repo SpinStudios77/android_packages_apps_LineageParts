@@ -166,6 +166,8 @@
     <string name="backlight_summary_enabled">Aktivert</string>
     <string name="disable_navkeys_title">Aktiver navigasjonsfelt på skjermen</string>
     <string name="disable_navkeys_summary">Aktiverer navigasjonsfelt på skjermen og deaktiverer de fysiske knappene</string>
+    <string name="navbar_keep_home_key_title">Behold Hjem-knappen</string>
+    <string name="navbar_keep_home_key_summary">Den fysiske Hjem-knappen virker fortsatt sammen med navigasjonsfeltet på skjermen</string>
     <string name="navigation_bar_category">Navigasjonsfelt</string>
     <string name="navigation_bar_left_summary">Plasser navigasjonsfeltet til venstre på skjermen i liggende modus</string>
     <string name="navigation_bar_home_long_press_title">Hjem langt trykk handling</string>

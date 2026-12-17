@@ -184,6 +184,8 @@
     <string name="backlight_summary_enabled">Habilitar</string>
     <string name="disable_navkeys_title">Habilitar barra de navegación</string>
     <string name="disable_navkeys_summary">Habilitar a barra de navegación na pantalla e deshabilitar os botóns físicos</string>
+    <string name="navbar_keep_home_key_title">Manter o botón principal</string>
+    <string name="navbar_keep_home_key_summary">O botón principal físico segue funcionando xunto coa barra de navegación na pantalla</string>
     <string name="swap_capacitive_keys_title">Cambiar botóns</string>
     <string name="swap_capacitive_keys_summary">Cambiar a orde dos botóns Recente e Atrás</string>
     <string name="navigation_bar_category">Barra de navegación</string>

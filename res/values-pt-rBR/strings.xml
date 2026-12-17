@@ -203,6 +203,8 @@
     <string name="backlight_summary_enabled">Ativado</string>
     <string name="disable_navkeys_title">Ativar barra de navegação na tela</string>
     <string name="disable_navkeys_summary">Ativar barra de navegação na tela e desativar botões físicos</string>
+    <string name="navbar_keep_home_key_title">Manter o botão de início</string>
+    <string name="navbar_keep_home_key_summary">O botão de início físico continua funcionando junto com a barra de navegação na tela</string>
     <string name="swap_capacitive_keys_title">Inverter botões capacitivos</string>
     <string name="swap_capacitive_keys_summary">Trocar a ordem dos botões de recentes e de voltar</string>
     <string name="navigation_bar_category">Barra de navegação</string>

@@ -203,6 +203,8 @@
     <string name="backlight_summary_enabled">已启用</string>
     <string name="disable_navkeys_title">启用屏幕上的导航栏</string>
     <string name="disable_navkeys_summary">启用屏幕上导航栏并禁用硬件按钮</string>
+    <string name="navbar_keep_home_key_title">保留 Home 键</string>
+    <string name="navbar_keep_home_key_summary">启用屏幕上的导航栏时，硬件 Home 键仍可使用</string>
     <string name="swap_capacitive_keys_title">交换电容式按钮</string>
     <string name="swap_capacitive_keys_summary">交换最近使用与后退按钮的顺序</string>
     <string name="navigation_bar_category">导航栏</string>

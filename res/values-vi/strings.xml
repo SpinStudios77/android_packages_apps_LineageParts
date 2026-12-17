@@ -203,6 +203,8 @@
     <string name="backlight_summary_enabled">Đã bật</string>
     <string name="disable_navkeys_title">Bật thanh điều hướng trên màn hình</string>
     <string name="disable_navkeys_summary">Bật thanh điều hướng trên màn hình và tắt các phím cứng</string>
+    <string name="navbar_keep_home_key_title">Giữ phím Trang chính</string>
+    <string name="navbar_keep_home_key_summary">Phím Trang chính vật lý vẫn hoạt động cùng với thanh điều hướng trên màn hình</string>
     <string name="swap_capacitive_keys_title">Hoán đổi phím</string>
     <string name="swap_capacitive_keys_summary">Đổi vị trí phím Đa nhiệm và Trở về</string>
     <string name="navigation_bar_category">Thanh điều hướng</string>

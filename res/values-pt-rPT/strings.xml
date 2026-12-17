@@ -203,6 +203,8 @@
     <string name="backlight_summary_enabled">Ativada</string>
     <string name="disable_navkeys_title">Ativar os botões virtuais</string>
     <string name="disable_navkeys_summary">Ativar os botões virtuais e desativar os botões físicos</string>
+    <string name="navbar_keep_home_key_title">Manter o botão Página Inicial</string>
+    <string name="navbar_keep_home_key_summary">O botão Página Inicial físico continua a funcionar juntamente com os botões virtuais</string>
     <string name="swap_capacitive_keys_title">Inverter botões</string>
     <string name="swap_capacitive_keys_summary">Inverter a ordem dos botões de Visão geral e Anterior</string>
     <string name="navigation_bar_category">Barra de navegação</string>

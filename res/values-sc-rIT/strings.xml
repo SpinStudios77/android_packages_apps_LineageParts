@@ -201,6 +201,8 @@
     <string name="backlight_summary_enabled">Abilitadu</string>
     <string name="disable_navkeys_title">Abilita sa barra de navigatzione in s\'ischermu</string>
     <string name="disable_navkeys_summary">Abilita sa barra de navigatzione un s\'ischermu e disativa is butones fìsicos</string>
+    <string name="navbar_keep_home_key_title">Mantène su butone pàgina printzipale</string>
+    <string name="navbar_keep_home_key_summary">Su butone pàgina printzipale fìsicu sighit a funtzionare paris cun sa barra de navigatzione in s\'ischermu</string>
     <string name="swap_capacitive_keys_title">Cuncàmbia is butones capatzitivos</string>
     <string name="swap_capacitive_keys_summary">Cuncàmbia s\'òrdine de is butones reghente e a coa</string>
     <string name="navigation_bar_category">Barra de navigatzione</string>

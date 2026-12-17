@@ -180,6 +180,8 @@
     <string name="backlight_summary_enabled">مفعل</string>
     <string name="disable_navkeys_title">تفعيل شريط التنقل على الشاشة</string>
     <string name="disable_navkeys_summary">تفعيل شريط التنقل على الشاشة وتعطيل أزرار الجهاز</string>
+    <string name="navbar_keep_home_key_title">الاحتفاظ بزر القائمة الرئيسية</string>
+    <string name="navbar_keep_home_key_summary">يظل زر القائمة الرئيسية في الجهاز يعمل مع شريط التنقل على الشاشة</string>
     <string name="swap_capacitive_keys_title">تبديل الأزرار الضغطية</string>
     <string name="swap_capacitive_keys_summary">قم بتبديل ترتيب زري التطبيقات الحديثة والرجوع</string>
     <string name="navigation_bar_category">شريط التنقل</string>

@@ -203,6 +203,8 @@
     <string name="backlight_summary_enabled">Cumasaithe</string>
     <string name="disable_navkeys_title">Cumasaigh barra nascleanúna ar an scáileán</string>
     <string name="disable_navkeys_summary">Cumasaigh barra nascleanúna ar an scáileán agus díchumasaigh cnaipí crua-earraí</string>
+    <string name="navbar_keep_home_key_title">Coinnigh an cnaipe baile</string>
+    <string name="navbar_keep_home_key_summary">Leanann an cnaipe baile crua-earraí ag obair in éineacht leis an mbarra nascleanúna ar an scáileán</string>
     <string name="swap_capacitive_keys_title">Babhtáil cnaipí capacitive</string>
     <string name="swap_capacitive_keys_summary">Babhtáil ord na n-úrscéalta agus na gcnaipí cúil</string>
     <string name="navigation_bar_category">Barra loingseoireachta</string>

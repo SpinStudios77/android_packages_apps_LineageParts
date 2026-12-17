@@ -181,6 +181,8 @@
     <string name="backlight_summary_enabled">Lubatud</string>
     <string name="disable_navkeys_title">Luba navigeerimisriba ekraanil</string>
     <string name="disable_navkeys_summary">Luba navigeerimisriba ekraanil ning keela riistvaralised nupud</string>
+    <string name="navbar_keep_home_key_title">Säilita kodunupp</string>
+    <string name="navbar_keep_home_key_summary">Riistvaraline kodunupp töötab edasi koos ekraanil oleva navigeerimisribaga</string>
     <string name="swap_capacitive_keys_title">Vaheta puutetundlikud nupud</string>
     <string name="swap_capacitive_keys_summary">Vaheta omavahel hiljutiste ja tagasinupp</string>
     <string name="navigation_bar_category">Navigeerimisriba</string>

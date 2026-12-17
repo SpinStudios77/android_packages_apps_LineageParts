@@ -203,6 +203,8 @@
     <string name="backlight_summary_enabled">Omogočena</string>
     <string name="disable_navkeys_title">Omogoči vrstico za krmarjenje na zaslonu</string>
     <string name="disable_navkeys_summary">Omogoči vrstico za krmarjenje na zaslonu in onemogoči fizične gumbe</string>
+    <string name="navbar_keep_home_key_title">Ohrani gumb Domov</string>
+    <string name="navbar_keep_home_key_summary">Fizični gumb Domov deluje tudi skupaj z vrstico za krmarjenje na zaslonu</string>
     <string name="swap_capacitive_keys_title">Zamenjaj kapacitivne gumbe</string>
     <string name="swap_capacitive_keys_summary">Zamenjaj vrstni red gumbov nedavno in nazaj</string>
     <string name="navigation_bar_category">Vrstica za krmarjenje</string>

@@ -201,6 +201,8 @@
     <string name="backlight_summary_enabled">ჩართული</string>
     <string name="disable_navkeys_title">სამოძრაო ზოლის გამოჩენა ეკრანზე</string>
     <string name="disable_navkeys_summary">ეკრანული სამოძრაო ღილაკების ჩართვა და ფიზიკურის გამორთვა</string>
+    <string name="navbar_keep_home_key_title">მთავარი ღილაკის შენარჩუნება</string>
+    <string name="navbar_keep_home_key_summary">ფიზიკური მთავარი ღილაკი ეკრანულ სამოძრაო ზოლთან ერთად აგრძელებს მუშაობას</string>
     <string name="swap_capacitive_keys_title">შეხებითი ღილაკების შენაცვლება</string>
     <string name="swap_capacitive_keys_summary">ბოლოებისა და უკუსვლის ღილაკებისთვის ადგილის გაცვლა</string>
     <string name="navigation_bar_category">სამოძრაო ზოლი</string>

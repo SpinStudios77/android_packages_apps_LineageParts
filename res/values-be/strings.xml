@@ -137,6 +137,8 @@
     <string name="backlight_summary_enabled">Уключана</string>
     <string name="disable_navkeys_title">Уключыць экранную панэль навігацыі</string>
     <string name="disable_navkeys_summary">Уключыць экранную панэль навігацыі і адключыць апаратныя кнопкі</string>
+    <string name="navbar_keep_home_key_title">Пакінуць кнопку «Дадому»</string>
+    <string name="navbar_keep_home_key_summary">Апаратная кнопка «Дадому» працуе разам з экраннай панэллю навігацыі</string>
     <string name="navigation_bar_category">Панэль навігацыі</string>
     <string name="navigation_bar_enable_taskbar_title">Уключыць панэль задач</string>
     <string name="navigation_bar_left_summary">Адлюстроўваць панэль навігацыі злева ў альбомнай арыентацыі</string>

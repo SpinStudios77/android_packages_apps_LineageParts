@@ -166,6 +166,8 @@
     <string name="backlight_summary_enabled">Geaktiveer</string>
     <string name="disable_navkeys_title">Aktiveer op-skerm navigasiebalk</string>
     <string name="disable_navkeys_summary">Aktiveer op-skerm navigasiebalk en deaktiveer hardewareknoppies</string>
+    <string name="navbar_keep_home_key_title">Behou die tuisknoppie</string>
+    <string name="navbar_keep_home_key_summary">Die hardeware-tuisknoppie bly werk saam met die op-skerm navigasiebalk</string>
     <string name="navigation_bar_category">Navigasiebalk</string>
     <string name="navigation_bar_left_summary">Plaas die navigasie balk aan die linkerkant van die skerm in landskap modus</string>
     <string name="navigation_bar_home_long_press_title">Tuis lang druk aksie</string>

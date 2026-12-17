@@ -177,6 +177,8 @@
     <string name="backlight_summary_enabled">Activado</string>
     <string name="disable_navkeys_title">Activar barra de navegación en pantalla</string>
     <string name="disable_navkeys_summary">Activar la barra de navegación en pantalla y desactivar los botones físicos</string>
+    <string name="navbar_keep_home_key_title">Mantener el botón de inicio</string>
+    <string name="navbar_keep_home_key_summary">El botón de inicio físico sigue funcionando junto con la barra de navegación en pantalla</string>
     <string name="navigation_bar_category">Barra de navegación</string>
     <string name="navigation_bar_left_summary">Colocar la barra de navegación a la izquierda de la pantalla en modo horizontal</string>
     <string name="navigation_bar_home_long_press_title">Acción de pulsación larga en Inicio</string>

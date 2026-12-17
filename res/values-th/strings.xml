@@ -178,6 +178,8 @@
     <string name="backlight_summary_enabled">เปิดใช้งาน</string>
     <string name="disable_navkeys_title">เปิดใช้งานแถบนำทางบนหน้าจอ</string>
     <string name="disable_navkeys_summary">เปิดใช้งานแถบนำทางบนหน้าจอและปิดการใช้งานปุ่มฮาร์ดแวร์</string>
+    <string name="navbar_keep_home_key_title">คงปุ่มหน้าหลักไว้</string>
+    <string name="navbar_keep_home_key_summary">ปุ่มหน้าหลักฮาร์ดแวร์ยังคงใช้งานได้ร่วมกับแถบนำทางบนหน้าจอ</string>
     <string name="swap_capacitive_keys_title">สลับปุ่มสัมผัส</string>
     <string name="swap_capacitive_keys_summary">สลับตำแหน่งของปุ่มรายการล่าสุดและปุ่มย้อนกลับ</string>
     <string name="navigation_bar_category">แถบนำทาง</string>

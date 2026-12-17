@@ -200,6 +200,8 @@
     <string name="backlight_summary_enabled">Ativade</string>
     <string name="disable_navkeys_title">Abilite la sbare di navigazion su schermi</string>
     <string name="disable_navkeys_summary">Abilite la sbare di navigazion su schermi e disative i botons fisics</string>
+    <string name="navbar_keep_home_key_title">Ten il boton Inizi</string>
+    <string name="navbar_keep_home_key_summary">Il boton Inizi fisic al continue a funzionâ dutun cu la sbare di navigazion su schermi</string>
     <string name="swap_capacitive_keys_title">Scambie i botons capacitîfs</string>
     <string name="swap_capacitive_keys_summary">Scambie l\'ordin dai botons \"resints\" e \"indaûr\"</string>
     <string name="navigation_bar_category">Sbare di navigazion</string>

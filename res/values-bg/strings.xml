@@ -200,6 +200,8 @@
     <string name="backlight_summary_enabled">Активирани</string>
     <string name="disable_navkeys_title">Разреши екранната лента за навигация</string>
     <string name="disable_navkeys_summary">Разреши екранна навигационна лента и забрани хардуерните бутони</string>
+    <string name="navbar_keep_home_key_title">Запази бутона \"Начало\"</string>
+    <string name="navbar_keep_home_key_summary">Хардуерният бутон \"Начало\" продължава да работи заедно с екранната лента за навигация</string>
     <string name="swap_capacitive_keys_title">Размени капацитивните бутони</string>
     <string name="swap_capacitive_keys_summary">Размяна на бутоните \"Последни\" и \"Назад\"</string>
     <string name="navigation_bar_category">Навигационна лента</string>

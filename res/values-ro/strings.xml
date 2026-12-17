@@ -203,6 +203,8 @@
     <string name="backlight_summary_enabled">Activat</string>
     <string name="disable_navkeys_title">Activare bară de navigare pe ecran</string>
     <string name="disable_navkeys_summary">Activare bara de navigare pe ecran și dezactivează butoanele hardware</string>
+    <string name="navbar_keep_home_key_title">Păstrează butonul Acasă</string>
+    <string name="navbar_keep_home_key_summary">Butonul Acasă fizic continuă să funcționeze alături de bara de navigare pe ecran</string>
     <string name="swap_capacitive_keys_title">Interschimbă butoanele capacitive</string>
     <string name="swap_capacitive_keys_summary">Interschimbă ordinea butoanelor Recente și Înapoi</string>
     <string name="navigation_bar_category">Bară de navigare</string>

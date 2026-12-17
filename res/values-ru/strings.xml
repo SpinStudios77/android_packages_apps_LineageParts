@@ -203,6 +203,8 @@
     <string name="backlight_summary_enabled">Включена</string>
     <string name="disable_navkeys_title">Включение экранной панели навигации</string>
     <string name="disable_navkeys_summary">Включить экранную панель навигации и отключить аппаратные кнопки</string>
+    <string name="navbar_keep_home_key_title">Сохранить кнопку «Домой»</string>
+    <string name="navbar_keep_home_key_summary">Аппаратная кнопка «Домой» продолжает работать вместе с экранной панелью навигации</string>
     <string name="swap_capacitive_keys_title">Поменять местами сенсорные кнопки</string>
     <string name="swap_capacitive_keys_summary">Поменять местами кнопки Недавние и Назад</string>
     <string name="navigation_bar_category">Панель навигации</string>

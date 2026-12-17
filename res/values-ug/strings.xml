@@ -203,6 +203,8 @@
     <string name="backlight_summary_enabled">قوزغىتىلغان</string>
     <string name="disable_navkeys_title">ئېكراندىكى يولباشچى بالداقنى قوزغات</string>
     <string name="disable_navkeys_summary">ئېكراندىكى يولباشچى بالداقنى قوزغىتىپ قاتتىق دېتال توپچىنى چەكلەيدۇ</string>
+    <string name="navbar_keep_home_key_title">باش ئېكران توپچىسىنى ساقلاش</string>
+    <string name="navbar_keep_home_key_summary">قاتتىق دېتال باش ئېكران توپچىسى ئېكراندىكى يولباشچى بالداق بىلەن بىللە ئىشلەۋېرىدۇ</string>
     <string name="swap_capacitive_keys_title">توپچە ئالماشتۇر</string>
     <string name="swap_capacitive_keys_summary">يېقىندا ئىشلەتكەن ۋە قايت توپچىنىڭ تەرتىپىنى ئالماشتۇرىدۇ</string>
     <string name="navigation_bar_category">يولباشچى بالداق</string>

@@ -175,6 +175,8 @@
     <string name="backlight_summary_enabled">Ynskeakele</string>
     <string name="disable_navkeys_title">On-screen navigaasjebalke ynskeakelje</string>
     <string name="disable_navkeys_summary">On-screen navigaasjebalke ynskeakelje en hardwareknoppen útskeakelje</string>
+    <string name="navbar_keep_home_key_title">Thúsknop behâlde</string>
+    <string name="navbar_keep_home_key_summary">De hardware-thúsknop bliuwt wurkjen neist de on-screen navigaasjebalke</string>
     <string name="navigation_bar_category">Navigaasjebalke</string>
     <string name="navigation_bar_left_summary">Navigaasjebalke oan de linkerkant fan it skerm toane yn lizzende stân</string>
     <string name="navigation_bar_home_long_press_title">Thúsknop lang yndrukke</string>

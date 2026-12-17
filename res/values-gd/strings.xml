@@ -184,6 +184,8 @@
     <string name="backlight_summary_enabled">An comas</string>
     <string name="disable_navkeys_title">Cuir an comas bàr seòladaireachd air an sgrìn</string>
     <string name="disable_navkeys_summary">Cuir an comas bàr seòladaireachd air an sgrìn is cuir à comas putanan bathair-chruaidh</string>
+    <string name="navbar_keep_home_key_title">Cùm putan na dachaigh</string>
+    <string name="navbar_keep_home_key_summary">Obraichidh putan na dachaigh bathair-chruaidh fhathast còmhla ris a’ bhàr seòladaireachd air an sgrìn</string>
     <string name="swap_capacitive_keys_title">Iomlaid na prìomh-phutanan</string>
     <string name="swap_capacitive_keys_summary">Cuir am putan “O chionn goirid” ’s am putan “Air ais” an àite càch a chèile</string>
     <string name="navigation_bar_category">Bàr na seòladaireachd</string>

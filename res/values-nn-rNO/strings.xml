@@ -203,6 +203,8 @@
     <string name="backlight_summary_enabled">På</string>
     <string name="disable_navkeys_title">Bruk navigasjonsfelt på skjermen</string>
     <string name="disable_navkeys_summary">Slå på navigasjonsfeltet på skjermen og slå av dei fysiske knappane</string>
+    <string name="navbar_keep_home_key_title">Behald heimknappen</string>
+    <string name="navbar_keep_home_key_summary">Den fysiske heimknappen verkar framleis saman med navigasjonsfeltet på skjermen</string>
     <string name="swap_capacitive_keys_title">Byt om på dei kapasitive knappane</string>
     <string name="swap_capacitive_keys_summary">Byt om på rekkjefølgja til oversikts- og tilbakeknappen</string>
     <string name="navigation_bar_category">Navigasjonsfelt</string>

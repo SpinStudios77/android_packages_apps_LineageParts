@@ -203,6 +203,8 @@
     <string name="backlight_summary_enabled">מופעל</string>
     <string name="disable_navkeys_title">הפעל מקשי ניווט על המסך</string>
     <string name="disable_navkeys_summary">מפעיל את מקשי ניווט על המסך ומשבית מקשים פיזיים</string>
+    <string name="navbar_keep_home_key_title">השאר את מקש הבית</string>
+    <string name="navbar_keep_home_key_summary">מקש הבית הפיזי ממשיך לפעול לצד מקשי הניווט על המסך</string>
     <string name="swap_capacitive_keys_title">החלפת מיקום מקשי מגע</string>
     <string name="swap_capacitive_keys_summary">החלפה בין המקשים \"חזור\" ו\"אחרונים\"</string>
     <string name="navigation_bar_category">סרגל ניווט</string>

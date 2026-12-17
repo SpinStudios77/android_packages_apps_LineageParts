@@ -80,6 +80,7 @@ public class ButtonSettings extends SettingsPreferenceFragment
     private static final String KEY_VOLUME_WAKE_SCREEN = "volume_wake_screen";
     private static final String KEY_VOLUME_ANSWER_CALL = "volume_answer_call";
     private static final String KEY_DISABLE_NAV_KEYS = "disable_nav_keys";
+    private static final String KEY_NAVBAR_KEEP_HOME_KEY = "navbar_keep_home_key";
     private static final String KEY_NAVIGATION_BACK_LONG_PRESS = "navigation_back_long_press";
     private static final String KEY_NAVIGATION_HOME_LONG_PRESS = "navigation_home_long_press";
     private static final String KEY_NAVIGATION_HOME_DOUBLE_TAP = "navigation_home_double_tap";
@@ -123,6 +124,7 @@ public class ButtonSettings extends SettingsPreferenceFragment
     private ListPreference mVolumeKeyCursorControl;
     private SwitchPreferenceCompat mSwapVolumeButtons;
     private SwitchPreferenceCompat mDisableNavigationKeys;
+    private SwitchPreferenceCompat mNavbarKeepHomeKey;
     private ListPreference mNavigationBackLongPressAction;
     private ListPreference mNavigationHomeLongPressAction;
     private ListPreference mNavigationHomeDoubleTapAction;
@@ -252,6 +254,15 @@ public class ButtonSettings extends SettingsPreferenceFragment
         } else {
             prefScreen.removePreference(mDisableNavigationKeys);
         }
+
+        // Keep the hardware home button with the nav bar on: needs a home key and a nav bar
+        // that can replace the hardware keys
+        mNavbarKeepHomeKey = findPreference(KEY_NAVBAR_KEEP_HOME_KEY);
+        if (!hasHomeKey || !isKeyDisablerSupported(getActivity())) {
+            prefScreen.removePreference(mNavbarKeepHomeKey);
+            mNavbarKeepHomeKey = null;
+        }
+        updateKeepHomeKeyVisibility();
         updateDisableNavkeysCategories(mDisableNavigationKeys.isChecked(), /* force */ true);
 
         if (hasPowerKey) {
@@ -725,7 +736,8 @@ public class ButtonSettings extends SettingsPreferenceFragment
             enablePreference(mBackLongPressAction, !navbarEnabled);
         }
         if (homeCategory != null) {
-            enablePreference(mHomeAnswerCall, !navbarEnabled);
+            // Answering calls with the home button works if the button was kept
+            enablePreference(mHomeAnswerCall, !navbarEnabled || isHomeKeyKept());
             enablePreference(mHomeLongPressAction, !navbarEnabled);
             enablePreference(mHomeDoubleTapAction, !navbarEnabled);
         }
@@ -741,6 +753,25 @@ public class ButtonSettings extends SettingsPreferenceFragment
             enablePreference(mAppSwitchPressAction, !navbarEnabled);
             enablePreference(mAppSwitchLongPressAction, !navbarEnabled);
         }
+    }
+
+    /**
+     * Shows the "keep the home button" switch only while the on-screen nav bar is on, the only
+     * case where the hardware home button gets turned off.
+     */
+    private void updateKeepHomeKeyVisibility() {
+        if (mNavbarKeepHomeKey != null) {
+            mNavbarKeepHomeKey.setVisible(mDisableNavigationKeys.isChecked());
+        }
+    }
+
+    /**
+     * Tells whether the user kept the hardware home button working with the nav bar on.
+     *
+     * @return true if the switch exists and is on
+     */
+    private boolean isHomeKeyKept() {
+        return mNavbarKeepHomeKey != null && mNavbarKeepHomeKey.isChecked();
     }
 
     private static boolean hasNavigationBar() {
@@ -816,12 +847,16 @@ public class ButtonSettings extends SettingsPreferenceFragment
             }
             writeDisableNavkeysOption(mDisableNavigationKeys.isChecked());
             updateDisableNavkeysOption();
+            updateKeepHomeKeyVisibility();
             updateDisableNavkeysCategories(true, false);
             mHandler.postDelayed(() -> {
                 mDisableNavigationKeys.setEnabled(true);
                 mNavigationPreferencesCat.setEnabled(mDisableNavigationKeys.isChecked());
                 updateDisableNavkeysCategories(mDisableNavigationKeys.isChecked(), false);
             }, 1000);
+        } else if (preference == mNavbarKeepHomeKey) {
+            // the switch saves itself; refresh what depends on the home button
+            updateDisableNavkeysCategories(mDisableNavigationKeys.isChecked(), false);
         } else if (preference == mPowerEndCall) {
             handleTogglePowerButtonEndsCallPreferenceClick();
             return true;
@@ -933,6 +968,10 @@ public class ButtonSettings extends SettingsPreferenceFragment
 
             if (!isKeyDisablerSupported(context)) {
                 result.add(KEY_DISABLE_NAV_KEYS);
+            }
+
+            if (!isKeyDisablerSupported(context) || !DeviceUtils.hasHomeKey(context)) {
+                result.add(KEY_NAVBAR_KEEP_HOME_KEY);
             }
 
             if (!isKeySwapperSupported(context)) {

@@ -203,6 +203,8 @@
     <string name="backlight_summary_enabled">有効</string>
     <string name="disable_navkeys_title">スクリーンナビゲーションバーを有効化</string>
     <string name="disable_navkeys_summary">スクリーンナビゲーションバーを有効にしてハードウェアボタンを無効にする</string>
+    <string name="navbar_keep_home_key_title">ホームボタンを維持</string>
+    <string name="navbar_keep_home_key_summary">スクリーンナビゲーションバーと併せてハードウェアのホームボタンも使用できます</string>
     <string name="swap_capacitive_keys_title">ハードウェアキーの入れ替え</string>
     <string name="swap_capacitive_keys_summary">履歴ボタンと戻るボタンの位置を入れ替えます</string>
     <string name="navigation_bar_category">ナビゲーションバー</string>

@@ -207,6 +207,8 @@
     <string name="backlight_summary_enabled">چالاککراو</string>
     <string name="disable_navkeys_title">چالاککردنی شریتی ڕێدۆزی لەسەر ڕوونما</string>
     <string name="disable_navkeys_summary">چالاککردنی شریتی ڕێدۆزی (Nav bar) و ناچالاککردنی دوگمە ڕەقەکاڵاکان</string>
+    <string name="navbar_keep_home_key_title">هێشتنەوەی دوگمەی ماڵەوە</string>
+    <string name="navbar_keep_home_key_summary">دوگمەی ماڵەوەی ڕەق لەگەڵ شریتی ڕێدۆزی سەر ڕوونما بەردەوام کار دەکات</string>
     <string name="swap_capacitive_keys_title">گۆڕینی شوێنی دوگمەکان</string>
     <string name="swap_capacitive_keys_summary">گۆڕینی شوێنی دوگمەی دوایین بەرنامەکان و گەڕانەوە</string>
     <string name="navigation_bar_category">شریتی ڕێدۆزی</string>

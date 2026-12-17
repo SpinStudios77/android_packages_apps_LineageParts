@@ -177,6 +177,8 @@
     <string name="backlight_summary_enabled">Omogućeno</string>
     <string name="disable_navkeys_title">Omogući zaslonsku navigacijsku traku</string>
     <string name="disable_navkeys_summary">Omogućite zaslonsku navigacijsku traku i onemogućite hardverske tipke</string>
+    <string name="navbar_keep_home_key_title">Zadrži tipku za početni zaslon</string>
+    <string name="navbar_keep_home_key_summary">Hardverska tipka za početni zaslon i dalje radi uz zaslonsku navigacijsku traku</string>
     <string name="swap_capacitive_keys_title">Zamijeni kapacitivne tipke</string>
     <string name="swap_capacitive_keys_summary">Zamijeni redoslijed tipki prikaz nedavnih aplikacija i natrag</string>
     <string name="navigation_bar_category">Navigacijska traka</string>

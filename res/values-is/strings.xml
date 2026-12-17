@@ -191,6 +191,8 @@
     <string name="backlight_summary_enabled">Virkt</string>
     <string name="disable_navkeys_title">Virkja leiðsagnarstiku á skjánum</string>
     <string name="disable_navkeys_summary">Virkja leiðsagnarstiku á skjánum og gera vélbúnaðarhnappa tækisins óvirka</string>
+    <string name="navbar_keep_home_key_title">Halda \'Heim\'-hnappnum</string>
+    <string name="navbar_keep_home_key_summary">\'Heim\'-hnappur tækisins virkar áfram samhliða leiðsagnarstikunni á skjánum</string>
     <string name="swap_capacitive_keys_title">Víxla snertihnöppum</string>
     <string name="swap_capacitive_keys_summary">Víxla \'Nýlegt\' og \'Til baka\' hnöppum</string>
     <string name="navigation_bar_category">Flakkstika</string>

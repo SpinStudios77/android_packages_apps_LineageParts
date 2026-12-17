@@ -196,6 +196,8 @@
     <string name="backlight_summary_enabled">Galluogwyd</string>
     <string name="disable_navkeys_title">Galluogi bar llywio ar y sgrin</string>
     <string name="disable_navkeys_summary">Galluogi\'r bar llywio ar y sgrin ac analluogi\'r botymau caledwedd</string>
+    <string name="navbar_keep_home_key_title">Cadw\'r botwm cartref</string>
+    <string name="navbar_keep_home_key_summary">Mae\'r botwm cartref caledwedd yn parhau i weithio ochr yn ochr â\'r bar llywio ar y sgrin</string>
     <string name="swap_capacitive_keys_title">Cyfnewid botymau cynhwysaidd</string>
     <string name="swap_capacitive_keys_summary">Cyfnewid trefn botymau nôl a diweddar</string>
     <string name="navigation_bar_category">Bar llywio</string>

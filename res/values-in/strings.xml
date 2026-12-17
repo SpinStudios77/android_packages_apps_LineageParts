@@ -198,6 +198,8 @@
     <string name="backlight_summary_enabled">Dihidupkan</string>
     <string name="disable_navkeys_title">Aktifkan navigasi pada layar</string>
     <string name="disable_navkeys_summary">Aktifkan layar navigasi bar dan menonaktifkan tombol pada perangkat keras</string>
+    <string name="navbar_keep_home_key_title">Pertahankan tombol home</string>
+    <string name="navbar_keep_home_key_summary">Tombol home perangkat keras tetap berfungsi bersama bilah navigasi di layar</string>
     <string name="swap_capacitive_keys_title">Tukar tombol kapasitif</string>
     <string name="swap_capacitive_keys_summary">Tukar urutan tombol ringkasan aplikasi dan tombol kembali</string>
     <string name="navigation_bar_category">Bar Navigasi</string>

@@ -175,6 +175,8 @@
     <string name="backlight_summary_enabled">Омогућено</string>
     <string name="disable_navkeys_title">Навигациона трака на екрану</string>
     <string name="disable_navkeys_summary">Омогућите навигациону траку на екрану и онемогућите хардверску дугмад.</string>
+    <string name="navbar_keep_home_key_title">Задржи дугме „Почетна“</string>
+    <string name="navbar_keep_home_key_summary">Хардверско дугме „Почетна“ наставља да ради уз навигациону траку на екрану</string>
     <string name="navigation_bar_category">Навигациона трака</string>
     <string name="navigation_bar_left_summary">Поставља навигациону траку слева у водоравном режиму.</string>
     <string name="navigation_bar_home_long_press_title">Дуги притисак на дугме „Почетна“</string>

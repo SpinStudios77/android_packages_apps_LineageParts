@@ -203,6 +203,8 @@
     <string name="backlight_summary_enabled">Włączono</string>
     <string name="disable_navkeys_title">Włącz ekranowy pasek nawigacji</string>
     <string name="disable_navkeys_summary">Włącz ekranowy pasek nawigacji i wyłącz przyciski sprzętowe</string>
+    <string name="navbar_keep_home_key_title">Zachowaj przycisk \"Ekran główny\"</string>
+    <string name="navbar_keep_home_key_summary">Sprzętowy przycisk \"Ekran główny\" nadal działa razem z ekranowym paskiem nawigacji</string>
     <string name="swap_capacitive_keys_title">Zamień miejscami przyciski pojemnościowe</string>
     <string name="swap_capacitive_keys_summary">Zamień miejscami przyciski: Ostatnio uruchomionych aplikacji z Wstecz</string>
     <string name="navigation_bar_category">Pasek nawigacji</string>

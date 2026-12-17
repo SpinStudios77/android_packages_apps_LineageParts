@@ -18,6 +18,13 @@
         android:summary="@string/disable_navkeys_summary"
         android:defaultValue="false" />
 
+    <!-- Only shown while the on-screen nav bar is on (ButtonSettings) -->
+    <lineageos.preference.LineageSecureSettingSwitchPreference
+        android:key="navbar_keep_home_key"
+        android:title="@string/navbar_keep_home_key_title"
+        android:summary="@string/navbar_keep_home_key_summary"
+        android:defaultValue="false" />
+
     <SwitchPreferenceCompat
         android:key="swap_capacitive_keys"
         android:title="@string/swap_capacitive_keys_title"

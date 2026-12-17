@@ -203,6 +203,8 @@
     <string name="backlight_summary_enabled">Ενεργοποιημένο</string>
     <string name="disable_navkeys_title">Ενεργοποίηση γραμμής πλοήγησης</string>
     <string name="disable_navkeys_summary">Ενεργοποίηση της γραμμής πλοήγησης στην οθόνη και απενεργοποίηση των φυσικών πλήκτρων</string>
+    <string name="navbar_keep_home_key_title">Διατήρηση πλήκτρου αρχικής οθόνης</string>
+    <string name="navbar_keep_home_key_summary">Το φυσικό πλήκτρο αρχικής οθόνης συνεχίζει να λειτουργεί μαζί με τη γραμμή πλοήγησης στην οθόνη</string>
     <string name="swap_capacitive_keys_title">Εναλλαγή πλήκτρων αφής</string>
     <string name="swap_capacitive_keys_summary">Εναλλαγή της διάταξης των πλήκτρων προσφάτων και πίσω</string>
     <string name="navigation_bar_category">Γραμμή πλοήγησης</string>

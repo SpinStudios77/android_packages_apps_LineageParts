@@ -203,6 +203,8 @@
     <string name="backlight_summary_enabled">Attivata</string>
     <string name="disable_navkeys_title">Abilita barra di navigazione su schermo</string>
     <string name="disable_navkeys_summary">Attiva la barra di navigazione a schermo e disattiva i pulsanti fisici</string>
+    <string name="navbar_keep_home_key_title">Mantieni il tasto Home</string>
+    <string name="navbar_keep_home_key_summary">Il tasto Home fisico continua a funzionare insieme alla barra di navigazione su schermo</string>
     <string name="swap_capacitive_keys_title">Inverti pulsanti capacitivi</string>
     <string name="swap_capacitive_keys_summary">Inverti la posizione dei pulsanti \"recenti\" ed \"indietro\" </string>
     <string name="navigation_bar_category">Barra di navigazione</string>

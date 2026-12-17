@@ -181,6 +181,8 @@
     <string name="backlight_summary_enabled">Käytössä</string>
     <string name="disable_navkeys_title">Näytön navigointipalkki</string>
     <string name="disable_navkeys_summary">Ota näytön navigointipalkki käyttöön ja poista fyysiset näppäimet käytöstä</string>
+    <string name="navbar_keep_home_key_title">Säilytä kotinäppäin</string>
+    <string name="navbar_keep_home_key_summary">Fyysinen kotinäppäin toimii edelleen näytön navigointipalkin rinnalla</string>
     <string name="swap_capacitive_keys_title">Vaihda kosketusnäppäimet</string>
     <string name="swap_capacitive_keys_summary">Vaihda Takaisin- ja Viimeisimmät-näppäinten paikkaa</string>
     <string name="navigation_bar_category">Navigointipalkki</string>

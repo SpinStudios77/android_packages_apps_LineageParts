@@ -172,6 +172,8 @@
     <string name="backlight_summary_enabled">Увімкнено</string>
     <string name="disable_navkeys_title">Увімкнути екранну панель навігації</string>
     <string name="disable_navkeys_summary">Увімкнути екранну панель навігації і вимкнути апаратні кнопки</string>
+    <string name="navbar_keep_home_key_title">Залишити кнопку «Додому»</string>
+    <string name="navbar_keep_home_key_summary">Апаратна кнопка «Додому» працює разом з екранною панеллю навігації</string>
     <string name="navigation_bar_category">Панель навігації</string>
     <string name="navigation_bar_left_summary">Показувати панель навігації зліва в альбомній орієнтації</string>
     <string name="navigation_bar_back_long_press_title">Затиснення «Назад»</string>

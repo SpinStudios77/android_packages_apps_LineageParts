@@ -199,6 +199,8 @@
     <string name="backlight_summary_enabled">已啟用</string>
     <string name="disable_navkeys_title">啟用螢幕上的導覽列</string>
     <string name="disable_navkeys_summary">啟用螢幕上的導覽列和停用實體按鍵</string>
+    <string name="navbar_keep_home_key_title">保留主畫面鍵</string>
+    <string name="navbar_keep_home_key_summary">啟用螢幕上的導覽列時，實體主畫面鍵仍可使用</string>
     <string name="swap_capacitive_keys_title">交換實體按鈕</string>
     <string name="swap_capacitive_keys_summary">交換總覽鍵和返回鍵的順序</string>
     <string name="navigation_bar_category">導覽列</string>
